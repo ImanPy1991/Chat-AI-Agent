@@ -1,0 +1,74 @@
+[
+  {
+    "role": "user",
+    "content": "می‌خوام پروفایل بسازم"
+  },
+  {
+    "role": "user",
+    "content": "میخوام برم سفر"
+  },
+  {
+    "role": "assistant",
+    "content":  "کجا میخوای بری ؟"
+  },
+  {
+    "role": "assistant",
+    "content":  "چقدر پول داری ؟"
+  },
+  {
+    "role": "assistant",
+    "content":  "چندروزه ؟"
+  },
+  {
+    "role": "assistant",
+    "content": "حتماً! اول لطفاً اسم کاملتون رو بگید."
+  },
+  {
+    "role": "user",
+    "content": "اسمم ایمان اسماعیلیه"
+  },
+  {
+    "role": "assistant",
+    "content": "عالی ایمان جان. شغل شما چیه؟ مثلاً برنامه‌نویس، مهندس، یا دکتر؟"
+  },
+  {
+    "role": "assistant",
+    "content": "لطفا ایمان جان بگو سفرت کاریه یا تفریحی چیه؟ مثلاً بیزینسی یا تقریحی یا ترکیبشون"
+  },
+  {
+    "role": "assistant",
+    "content": "عالی علی جان. نقش شما چیه؟ مثلاً برنامه‌نویس، دانشجو، یا پزشک؟"
+  },
+  {
+    "role": "user",
+    "content": "برنامه‌نویس پایتون هستم"
+  },
+  {
+    "role": "assistant",
+    "content": "چه مهارت‌هایی داری؟ مثلاً Flask، Django، یا Machine Learning؟"
+  },
+  {
+    "role": "user",
+    "content": "Flask و NLP"
+  },
+  {
+    "role": "assistant",
+    "content": "پروفایل شما آماده‌ست. می‌خوای ذخیره‌ش کنم؟"
+  },
+  {
+    "role": "user",
+    "content": "بله لطفاً"
+  },
+  {
+    "role": "function_call",
+    "name": "profile_create",
+    "arguments": {
+      "name": "iman esmaeeli",
+      "role": "برنامه‌نویس پایتون",
+      "skills": "Flask, NLP"
+    }
+  }
+]
+
+
+
